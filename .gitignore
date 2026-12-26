@@ -1,0 +1,17 @@
+#Backend
+backend-api/vendor/
+backend-api/node_modules/
+backend-api/.env
+backend-api/storage/*.key
+backend-api/storage/logs/*
+#Frontend
+frontend-web/node_modules/
+frontend-web/dist/
+#Mobile
+mobile-app/.build/
+mobile-app/.dart_tool/
+#OS
+.Ds_Store
+*.log
+EOT
+
