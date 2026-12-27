@@ -1,17 +1,22 @@
-#Backend
+# Backend
 backend-api/vendor/
 backend-api/node_modules/
 backend-api/.env
 backend-api/storage/*.key
 backend-api/storage/logs/*
-#Frontend
+
+# Frontend
 frontend-web/node_modules/
 frontend-web/dist/
-#Mobile
-mobile-app/.build/
-mobile-app/.dart_tool/
-#OS
-.Ds_Store
-*.log
-EOT
 
+# Mobile
+mobile-app/build/
+mobile-app/.dart_tool/
+mobile-app/.packages
+mobile-app/ios/Pods/
+
+# OS et éditeurs
+.DS_Store
+*.log
+.vscode/
+.idea/
