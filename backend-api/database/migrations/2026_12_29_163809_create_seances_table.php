@@ -13,6 +13,10 @@ return new class extends Migration
     {
         Schema::create('seances', function (Blueprint $table) {
             $table->id();
+            $table->foreignId('profil_repetiteur_id')->constrained()->onDelete('cascade');
+            $table->foreignId('eleve_id')->constrained('users')->onDelete('cascade');
+            $table->dateTime('date_heure');
+            $table->enum('statut', ['planifiee', 'terminee', 'annulee', 'absence'])->default('planifiee');
             $table->timestamps();
         });
     }

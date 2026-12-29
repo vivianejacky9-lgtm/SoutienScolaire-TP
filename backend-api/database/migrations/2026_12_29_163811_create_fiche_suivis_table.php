@@ -13,6 +13,11 @@ return new class extends Migration
     {
         Schema::create('fiche_suivis', function (Blueprint $table) {
             $table->id();
+            $table->foreignId('seance_id')->constrained()->onDelete('cascade');
+            $table->text('contenu_travaille');
+            $table->text('devoirs')->nullable();
+            $table->text('observations')->nullable();
+            $table->boolean('eleve_present')->default(true);
             $table->timestamps();
         });
     }
