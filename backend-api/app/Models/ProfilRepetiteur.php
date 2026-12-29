@@ -24,8 +24,8 @@ class ProfilRepetiteur extends Model
         'matieres' => 'array', 
         'niveaux' => 'array', 
         'diplomes' => 'array', 
-        'disponibilites' => 'array'
-        'diplome_verifie' => 'boolean',
+        'disponibilites' => 'array',
+        'diplome_verifie' => 'boolean'
     ];
 
     public function user() { 
